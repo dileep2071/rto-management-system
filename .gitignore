@@ -1,0 +1,6 @@
+.DS_Store
+.env
+storage/sessions/sess_*
+storage/logs/*.log
+!storage/sessions/.gitkeep
+!storage/logs/.gitkeep

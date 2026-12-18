@@ -1,0 +1,1 @@
+<section class="error-page"><span class="error-code">422</span><div class="service-icon"><?= icon('info', 34) ?></div><h1>Please review the details.</h1><p><?= e($errorMessage ?? 'The request could not be validated.') ?></p><button class="button button-primary" type="button" data-history-back>Go back and review <?= icon('arrow', 17) ?></button></section>
